@@ -1,0 +1,19 @@
+{
+    "version": "2.1.0",
+    "fecha": "2025-03-19",
+    "cambios": [
+        "Calendario de estudio de 8 semanas",
+        "Complementos con búsqueda Twinkl",
+        "Botón flotante No Entendí",
+        "Historia 4° básico completa",
+        "Sistema de backup/restaurar"
+    ],
+    "clases": {
+        "lenguaje": 15,
+        "matematicas": 34,
+        "ciencias": 11,
+        "historia": 9,
+        "total": 69
+    },
+    "proximaActualizacion": "5° básico + Inglés"
+}
